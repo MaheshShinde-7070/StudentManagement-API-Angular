@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+**/Logs/*.txt
+
+# Angular
+**/node_modules/
+**/.angular/
+
+# Environment files
+.env
